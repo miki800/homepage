@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>予約 | ことば・まなびの広場</title>
+  <meta name="description" content="ことば・まなびの広場の予約ページです。はじめての方向けの20分無料オンライン相談から、対面・オンライン・訪問の個別相談まで受け付けています。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a href="#main" class="skip-link">メインコンテンツへスキップ</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="site-logo">ことば・まなびの広場</a>
+      <nav class="site-nav" aria-label="グローバルナビゲーション">
+        <ul>
+          <li><a href="index.html#news">お知らせ</a></li>
+          <li><a href="index.html#soudan">相談内容</a></li>
+          <li><a href="index.html#fee">費用</a></li>
+          <li><a href="faq.html">よくある質問</a></li>
+          <li><a href="yoyaku.html" class="nav-yoyaku">予約</a></li>
+          <li><a href="index.html#contact" class="nav-contact">問い合わせ</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" id="mobile-nav" aria-label="モバイルナビゲーション">
+    <ul>
+      <li><a href="index.html#news">お知らせ</a></li>
+      <li><a href="index.html#soudan">相談内容</a></li>
+      <li><a href="index.html#fee">費用</a></li>
+      <li><a href="faq.html">よくある質問</a></li>
+      <li><a href="yoyaku.html">予約</a></li>
+      <li><a href="index.html#contact">問い合わせ</a></li>
+    </ul>
+  </nav>
+
+  <main id="main">
+    <nav class="breadcrumb" aria-label="パンくずリスト">
+      <a href="index.html">🏠 HOME</a>
+      <span aria-hidden="true">&gt;</span>
+      <span aria-current="page">予約</span>
+    </nav>
+
+    <section aria-labelledby="yoyaku-heading" style="padding: 48px 24px 64px;">
+      <h1 id="yoyaku-heading" class="section-title">予約</h1>
+
+      <div class="subpage-wrap" style="padding-top: 0;">
+        <p class="yoyaku-intro">ご希望のコースをお選びください。<br>はじめての方はまず20分の無料オンライン相談をお申し込みください。</p>
+
+        <form action="#" method="post" aria-label="予約フォーム">
+          <fieldset style="border:none;">
+            <legend class="section-title" style="font-size:15px; text-align:left; margin-bottom:20px;">コースを選んでください</legend>
+
+            <div class="yoyaku-options">
+
+              <label class="yoyaku-option-label">
+                <input type="radio" name="course" value="free" checked>
+                <span class="yoyaku-option-icon" aria-hidden="true">🎁</span>
+                <span>
+                  <strong>はじめての方</strong>　オンライン無料相談 20分<br>
+                  <small style="font-weight:400; color:var(--text-mid);">ZoomまたはLINEビデオ通話 ／ 無料</small>
+                </span>
+              </label>
+
+              <label class="yoyaku-option-label">
+                <input type="radio" name="course" value="online60">
+                <span class="yoyaku-option-icon" aria-hidden="true">💻</span>
+                <span>
+                  <strong>2回目以降の方</strong>　オンライン 60分<br>
+                  <small style="font-weight:400; color:var(--text-mid);">5,000円</small>
+                </span>
+              </label>
+
+              <label class="yoyaku-option-label">
+                <input type="radio" name="course" value="online40">
+                <span class="yoyaku-option-icon" aria-hidden="true">💻</span>
+                <span>
+                  <strong>2回目以降の方</strong>　オンライン 40分<br>
+                  <small style="font-weight:400; color:var(--text-mid);">4,000円</small>
+                </span>
+              </label>
+
+              <label class="yoyaku-option-label">
+                <input type="radio" name="course" value="taimen60">
+                <span class="yoyaku-option-icon" aria-hidden="true">🏫</span>
+                <span>
+                  <strong>2回目以降の方</strong>　教室対面 60分<br>
+                  <small style="font-weight:400; color:var(--text-mid);">6,000円</small>
+                </span>
+              </label>
+
+              <label class="yoyaku-option-label">
+                <input type="radio" name="course" value="taimen40">
+                <span class="yoyaku-option-icon" aria-hidden="true">🏫</span>
+                <span>
+                  <strong>2回目以降の方</strong>　教室対面 40分<br>
+                  <small style="font-weight:400; color:var(--text-mid);">4,500円</small>
+                </span>
+              </label>
+
+              <label class="yoyaku-option-label">
+                <input type="radio" name="course" value="houmon60">
+                <span class="yoyaku-option-icon" aria-hidden="true">🏠</span>
+                <span>
+                  <strong>2回目以降の方</strong>　自宅訪問 60分<br>
+                  <small style="font-weight:400; color:var(--text-mid);">6,000円＋移動費（1kmあたり100円）</small>
+                </span>
+              </label>
+
+            </div>
+          </fieldset>
+
+          <div class="yoyaku-submit-wrap">
+            <button type="submit" class="yoyaku-submit">
+              予約フォームへ進む →
+            </button>
+          </div>
+        </form>
+
+        <p style="text-align:center; margin-top:28px; font-size:12px; color:var(--text-mid);">
+          ご不明な点は<a href="index.html#contact" style="color:var(--teal-dark); text-decoration:underline;">お問い合わせ</a>からお気軽にご連絡ください。
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">ことば・まなびの広場</a>
+          <nav class="footer-sns" aria-label="SNSリンク">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="X(Twitter)">X</a>
+            <a href="#" aria-label="Instagram">◎</a>
+          </nav>
+        </div>
+        <div class="footer-nav-grid">
+          <div class="footer-nav-col">
+            <h4>相談室について</h4>
+            <ul>
+              <li><a href="sodanshitsu/index.html">サービス概要</a></li>
+              <li><a href="sodanshitsu/index.html#profile">自己紹介</a></li>
+              <li><a href="riyoukiyaku.html">利用規約</a></li>
+            </ul>
+          </div>
+          <div class="footer-nav-col">
+            <h4>相談内容</h4>
+            <ul>
+              <li><a href="soudan/kotoba.html">言葉</a></li>
+              <li><a href="soudan/hatsuon.html">発音</a></li>
+              <li><a href="soudan/kituon.html">吃音</a></li>
+              <li><a href="soudan/eigo.html">英語学習</a></li>
+            </ul>
+          </div>
+          <div class="footer-nav-col">
+            <h4><a href="index.html#fee">費用</a></h4>
+            <h4 style="margin-top:14px;"><a href="yoyaku.html">予約</a></h4>
+            <h4 style="margin-top:14px;"><a href="faq.html">よくある質問</a></h4>
+          </div>
+          <div class="footer-nav-col">
+            <h4>問い合わせ</h4>
+            <ul>
+              <li><a href="#">LINE</a></li>
+              <li><a href="#">Google form</a></li>
+              <li><a href="#">メール</a></li>
+            </ul>
+            <a href="yoyaku.html" class="footer-cta-btn">予約する</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 ことば・まなびの広場. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
